@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-# Texto 1
+<!--# Texto 1
 ## Texto 2
 ### Texto 3
 #### Texto 4
