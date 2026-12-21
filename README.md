@@ -1,17 +1,12 @@
 ## Hi there 👋
 
-<!-- cabeçalho-->
+*italico* ou _italico_
+**negrito** ou __negrito__
+___negrito e italico___
 
-# Titulo
-## Titulo 2
-### Titulo 3
-#### Titulo 4
-##### Titulo 5
-###### Titulo 6
-
-
-
-
+- Lista 1
+- Lista 2
+  - Sublista
 
 <!--
 **WRF-Dev/WRF-Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
