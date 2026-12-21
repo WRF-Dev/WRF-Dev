@@ -20,6 +20,13 @@ ___negrito e italico___
 `print('Hello, word!!!')`
 ```print('Hello word!!')```
 
+------------------------------------------------
+
+> Texto
+
+| cabeçalho 1 | Cabeçalho 2 |
+|-------------|-------------|
+
 
 <!--
 **WRF-Dev/WRF-Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
