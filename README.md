@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+# Texto 1
+## Texto 2
+### Texto 3
+#### Texto 4
+##### Texto 5
+###### Texto 6
+
 *italico* ou _italico_
 **negrito** ou __negrito__
 ___negrito e italico___
