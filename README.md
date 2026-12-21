@@ -27,6 +27,9 @@ ___negrito e italico___
 | cabeçalho 1 | Cabeçalho 2 |
 |-------------|-------------|
 
+-[x] Tarefa 1 <br>
+-[ ] Tarefa 2
+
 
 <!--
 **WRF-Dev/WRF-Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
