@@ -1,54 +1,7 @@
-## Hi there 👋
+<center><h2>Whats Up, Welcome My Word!<H2><center>
 
-<!--# Texto 1
-## Texto 2
-### Texto 3
-#### Texto 4
-##### Texto 5
-###### Texto 6
+-------------------------------------------------------------------------------------------------------------------------------------------
 
-*italico* ou _italico_
-**negrito** ou __negrito__
-___negrito e italico___
+*Desenvolvedor backend em formação, focado em Python. Acredito que a melhor forma de aprender programação é construindo — por isso desenvolvo projetos práticos que evoluem junto com o meu aprendizado. Meu principal projeto é o NexBank, um sistema bancário simulado via terminal, que já passou por duas versões e continua crescendo conforme estudo novos conceitos. Aqui no GitHub você encontra essa evolução registrada, versão por versão.*
 
-- Lista 1
-- Lista 2
-  - Sublista
-
-1. Lista 1
-2. Lista 2 
-    1. sublista
-
-[Texto da imagem](https://diegomariano.com/wp-content/uploads/2020/08/word-image-2.jpeg)
-
-
-![Texto da imagem](https://diegomariano.com/wp-content/uploads/2020/08/word-image-2.jpeg)
-
-`print('Hello, word!!!')`
-```print('Hello word!!')```
-
-------------------------------------------------
-
-> Texto
-
-| cabeçalho 1 | Cabeçalho 2 |
-|-------------|-------------|
-
--[x] Tarefa 1 <br>
--[ ] Tarefa 2
-
-
-<!--
-**WRF-Dev/WRF-Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+-------------------------------------------------------------------------------------------------------------------------------------------
