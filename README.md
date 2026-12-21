@@ -15,6 +15,9 @@ ___negrito e italico___
 [Texto da imagem](https://diegomariano.com/wp-content/uploads/2020/08/word-image-2.jpeg)
 
 
+![Texto da imagem](https://diegomariano.com/wp-content/uploads/2020/08/word-image-2.jpeg)
+
+
 <!--
 **WRF-Dev/WRF-Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
