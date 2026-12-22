@@ -6,8 +6,11 @@
 #### 📫 [Acesse o meu LinkedIn](www.linkedin.com/in/wrf-dev)
 -------------------------------------------------------------------------------------------------------------------------------------------
 ### My Tecnologies:
+<p aligh="center">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" width="60px"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="60px">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg" width="60px">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kalilinux/kalilinux-plain-wordmark.svg" width="60px">
+</p>
 -------------------------------------------------------------------------------------------------------------------------------------------
-[![WRD-Dev GitHub stats](https://github-stats-extended.vercel.app/api?username=WRF-Dev&theme=radical)
+
+![WRD-Dev GitHub stats](https://github-stats-extended.vercel.app/api?username=WRF-Dev&theme=radical)
