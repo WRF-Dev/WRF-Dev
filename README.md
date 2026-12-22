@@ -6,4 +6,4 @@
 📫 [Acesse o meu LinkedIn](www.linkedin.com/in/wrf-dev)
 -------------------------------------------------------------------------------------------------------------------------------------------
 ### My Tecnologies:
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" width="100px">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" width="120px">
