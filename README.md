@@ -14,4 +14,5 @@
 </p>
 -------------------------------------------------------------------------------------------------------------------------------------------
 
-![WRD-Dev GitHub stats](https://github-stats-extended.vercel.app/api?username=WRF-Dev&theme=radical)
+![WRF-Dev GitHub stats](https://github-stats-extended.vercel.app/api?username=WRF-Dev&theme=radical)
+![WRF-Dev GitHub stats](https://github-readme-stats.vercel.app/api/top-langs/?username=WRF-Dev&layout=compact&langs_count=7&theme=radical)
